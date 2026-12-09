@@ -1,4 +1,5 @@
 config/connexion.php
+config/deconnexion.php
 .env
 .env.local
 *.pem
