@@ -1,0 +1,10 @@
+config/connexion.php
+.env
+.env.local
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
