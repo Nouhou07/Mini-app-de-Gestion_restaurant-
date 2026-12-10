@@ -16,16 +16,29 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
     <title>Document</title>
 </head>
 <body>
+     <header class="barre">
+        <h2 class="nom-resto">Chez [NOM]</h2>
+        <span class="badge">Table T05</span>
+    </header>
+    <h1>Bienvenue</h1>
+    <p class="aide">Dites-nous qui vous êtes pour suivre votre commande.</p>
     <form action="" method="POST">
-       <label for="nom">Nom complet</label>
-       <input type="text" id="nom" name="nom" required>
-       <label for="numero">Numero</label>
-       <input type="tel" id="numero" name="numero" required>
+
+     <div class="champ">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" required>
+     </div>
+     <div class="numero">
+            <label for="numero">Numero</label>
+            <input type="tel" id="numero" name="numero" autocomplete="tel" required>
+     </div>
     
     <button type="submit">Continuer</button>
     </form>
+    <p class="note">Votre numéro sert uniquement à votre reçu.</p>
 </body>
 </html>
