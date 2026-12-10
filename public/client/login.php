@@ -16,7 +16,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style.css/style.css?v=2" >
     <title>Document</title>
 </head>
 <body>
@@ -36,9 +36,14 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             <label for="numero">Numero</label>
             <input type="tel" id="numero" name="numero" autocomplete="tel" required>
      </div>
-    
-    <button type="submit">Continuer</button>
+     <input type="text" id="erreur" value="Erreur" placeholder="Ereur"  disabled>
+     
+    <section class="vide">
+        
+     </section>
+    <button type="submit">Voir le menu</button>
     </form>
     <p class="note">Votre numéro sert uniquement à votre reçu.</p>
+     
 </body>
 </html>
